@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Phalon ke Naam — Hindi ➜ English</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Phalon ka Naam (Hindi → English)</h1>
+      <p>Hindi naam likho ya list se select karo — English meaning turant mil jayega.</p>
+    </header>
+
+    <section class="search-card">
+      <div class="input-row">
+        <input id="query" list="fruits-list" placeholder="Jaise: seb, aam, dragon phal..." autocomplete="off" />
+        <button id="searchBtn">Khoj</button>
+      </div>
+
+      <datalist id="fruits-list">
+        <!-- options will be filled by sycripts.jss -->
+      </datalist>
+
+      <div id="result" class="result">Type karo aur "Khoj" dabao — ya Enter press karo.</div>
+
+      <div class="all-list">
+        <h3>Available (Hindi → English)</h3>
+        <ul id="allFruits">
+          <!-- filled by sycripts.jss -->
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <small>Built from your Python dictionary — converted to a tiny web app.</small>
+    </footer>
+  </main>
+
+ 
+<script src="sycripts.js"></script>
+</body>
+</html>
+
